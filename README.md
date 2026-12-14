@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/apuvaraut/DailyCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/apuvaraut/DailyCode/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/apuvaraut/DailyCode/tree/master/2161-partition-array-according-to-given-pivot) |
+| [2601-prime-subtraction-operation](https://github.com/apuvaraut/DailyCode/tree/master/2601-prime-subtraction-operation) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/apuvaraut/DailyCode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Two Pointers
 |  |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/apuvaraut/DailyCode/tree/master/1004-max-consecutive-ones-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/apuvaraut/DailyCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/apuvaraut/DailyCode/tree/master/2024-maximize-the-confusion-of-an-exam) |
+| [2601-prime-subtraction-operation](https://github.com/apuvaraut/DailyCode/tree/master/2601-prime-subtraction-operation) |
 ## Math
 |  |
 | ------- |
@@ -60,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0343-integer-break](https://github.com/apuvaraut/DailyCode/tree/master/0343-integer-break) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/apuvaraut/DailyCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0509-fibonacci-number](https://github.com/apuvaraut/DailyCode/tree/master/0509-fibonacci-number) |
+| [2601-prime-subtraction-operation](https://github.com/apuvaraut/DailyCode/tree/master/2601-prime-subtraction-operation) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -156,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0611-valid-triangle-number](https://github.com/apuvaraut/DailyCode/tree/master/0611-valid-triangle-number) |
 | [0680-valid-palindrome-ii](https://github.com/apuvaraut/DailyCode/tree/master/0680-valid-palindrome-ii) |
 | [0881-boats-to-save-people](https://github.com/apuvaraut/DailyCode/tree/master/0881-boats-to-save-people) |
+| [2601-prime-subtraction-operation](https://github.com/apuvaraut/DailyCode/tree/master/2601-prime-subtraction-operation) |
 ## Quicksort
 |  |
 | ------- |
@@ -287,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/apuvaraut/DailyCode/tree/master/0204-count-primes) |
+| [2601-prime-subtraction-operation](https://github.com/apuvaraut/DailyCode/tree/master/2601-prime-subtraction-operation) |
 ## Primality Test
 |  |
 | ------- |
